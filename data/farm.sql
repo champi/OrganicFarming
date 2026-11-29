@@ -184,6 +184,7 @@ INSERT INTO "observations" VALUES(12,'2026-11-18',12,NULL,'disease','powdery mil
 INSERT INTO "observations" VALUES(13,'2026-11-18',12,NULL,'phenology','hand-pollinated 1 female flower',NULL,NULL,NULL,'male flower used did not seem healthy');
 INSERT INTO "observations" VALUES(14,'2026-11-19',12,NULL,'phenology','hand-pollinated 2 female flowers',NULL,NULL,NULL,'on two other plants; healthy male flower used');
 INSERT INTO "observations" VALUES(15,'2026-11-25',12,NULL,'phenology','poor pollination seems to be the cause of small fruits',NULL,NULL,NULL,'6 mini fruits ~40 g each; one ~150 g fruit looked half pollinated');
+INSERT INTO "observations" VALUES(16,'2026-11-28',11,NULL,'phenology','first female flower open',NULL,NULL,NULL,'on some of the 7 plants; number of plants not stated');
 CREATE TABLE plantings (
   id              INTEGER PRIMARY KEY,
   crop_id         INTEGER NOT NULL REFERENCES crops(id),
