@@ -135,6 +135,7 @@ INSERT INTO "harvests" VALUES(3,'2026-11-19',12,0.235,2,'from the biggest of the
 INSERT INTO "harvests" VALUES(4,'2026-11-25',12,0.24,6,'mini zucchinis, about 40 g each; poor pollination; harvest date not stated, logged as date reported');
 INSERT INTO "harvests" VALUES(5,'2026-11-23',12,0.15,1,'looked about half pollinated; date approximate ("about 2 days ago")');
 INSERT INTO "harvests" VALUES(6,'2026-11-25',12,0.26,1,'looks good');
+INSERT INTO "harvests" VALUES(7,'2026-11-28',12,0.187,1,NULL);
 CREATE TABLE inputs (                     -- things applied: biochar mix, bone ash, Great White …
   id      INTEGER PRIMARY KEY,
   name    TEXT NOT NULL UNIQUE,
