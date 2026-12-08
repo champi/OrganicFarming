@@ -187,6 +187,7 @@ INSERT INTO "observations" VALUES(14,'2026-11-19',12,NULL,'phenology','hand-poll
 INSERT INTO "observations" VALUES(15,'2026-11-25',12,NULL,'phenology','poor pollination seems to be the cause of small fruits',NULL,NULL,NULL,'6 mini fruits ~40 g each; one ~150 g fruit looked half pollinated');
 INSERT INTO "observations" VALUES(16,'2026-11-28',11,NULL,'phenology','first female flower open',NULL,NULL,NULL,'on some of the 7 plants; number of plants not stated');
 INSERT INTO "observations" VALUES(17,'2026-11-28',11,NULL,'phenology','first male flowers open',NULL,NULL,NULL,'opened a few days before the first female (2026-11-28); exact date not stated; date reported, not date of opening');
+INSERT INTO "observations" VALUES(18,'2026-12-08',16,NULL,'phenology','emergence: 5 of 8 came up',NULL,NULL,NULL,'3 did not come up; date reported, not date counted');
 CREATE TABLE plantings (
   id              INTEGER PRIMARY KEY,
   crop_id         INTEGER NOT NULL REFERENCES crops(id),
@@ -221,6 +222,7 @@ INSERT INTO "plantings" VALUES(13,10,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NUL
 INSERT INTO "plantings" VALUES(14,3,NULL,8,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'4-6 plants, with strawberries',NULL);
 INSERT INTO "plantings" VALUES(15,10,NULL,3,NULL,'direct_seed','2026-11-12',NULL,8,NULL,NULL,NULL,NULL,NULL,'about one pumpkin every 4 corn clusters',NULL);
 INSERT INTO "plantings" VALUES(16,9,4,6,NULL,'direct_seed','2026-11-16',NULL,8,NULL,NULL,NULL,NULL,NULL,'second sowing next to the 2026-10-12 planting; same amendments',NULL);
+INSERT INTO "plantings" VALUES(17,9,NULL,6,NULL,'direct_seed','2026-12-08',NULL,3,NULL,NULL,NULL,NULL,NULL,'resow of the 3 that did not come up from the 2026-11-16 sowing; variety and amendments not stated',NULL);
 CREATE TABLE schema_migrations (
     name TEXT PRIMARY KEY,
     sha256 TEXT NOT NULL,
