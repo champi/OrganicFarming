@@ -57,7 +57,7 @@ INSERT INTO "applications" VALUES(42,'2026-11-13',7,NULL,10,9.0,'g','per_cluster
 INSERT INTO "applications" VALUES(43,'2026-11-16',11,NULL,7,NULL,NULL,NULL,'diluted 1:5 with water');
 INSERT INTO "applications" VALUES(44,'2026-11-16',16,NULL,2,1.0,'handful','per_plant','at sowing, in planting hole');
 INSERT INTO "applications" VALUES(45,'2026-11-16',16,NULL,1,NULL,NULL,NULL,'at sowing');
-INSERT INTO "applications" VALUES(46,'2026-12-08',11,NULL,10,NULL,NULL,NULL,'first K application; at flowering; quantity not stated');
+INSERT INTO "applications" VALUES(46,'2026-12-08',11,NULL,10,7.0,'g','per_plant','first K application; at flowering; amount approximate ("around 7 g")');
 INSERT INTO "applications" VALUES(47,'2026-12-08',11,NULL,8,NULL,NULL,NULL,'at flowering; type, dilution and quantity not stated');
 CREATE TABLE beds (                       -- where things grow
   id        INTEGER PRIMARY KEY,
